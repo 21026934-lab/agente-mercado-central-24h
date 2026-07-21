@@ -1,0 +1,18 @@
+# Datos generados por el notebook (no son código, no deben ir al repo)
+docs/
+chroma_db/
+logs.jsonl
+deploy_oci/chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entorno / credenciales
+.env
+*.pem
+*.key
+
+# Sistema
+.DS_Store
