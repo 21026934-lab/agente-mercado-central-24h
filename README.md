@@ -85,7 +85,11 @@ en vez de inventar una respuesta.
 
 ## ☁️ Deploy en OCI
 
-_(Sección a completar tras el despliegue)_
+<img width="921" height="608" alt="image" src="https://github.com/user-attachments/assets/3f31c8a9-e876-4712-ab94-c1e7684f6298" />
+<img width="921" height="596" alt="image" src="https://github.com/user-attachments/assets/d6abf40e-8f95-45b5-8f8e-adafb1686996" />
+<img width="921" height="599" alt="image" src="https://github.com/user-attachments/assets/b52ab264-c37a-469e-b498-a2ec739f83b0" />
+<img width="921" height="588" alt="image" src="https://github.com/user-attachments/assets/3d618d0a-d47d-4920-8b92-6161f459b613" />
+
 
 ## 📊 Registro de ejecución
 
