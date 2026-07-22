@@ -1,0 +1,8 @@
+google-generativeai
+chromadb
+pypdf
+openpyxl
+pandas
+requests
+flask
+gunicorn

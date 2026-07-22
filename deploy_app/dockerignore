@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+docs/
+chroma_db/
+logs.jsonl
+.git/
+.gitignore
+README.md
